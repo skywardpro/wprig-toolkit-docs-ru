@@ -1,0 +1,18 @@
+﻿Name,Short Description,Select,Status,Tech,Source
+Daynight,WP Rig component to provide a day/night mode.,Global Feature,In development,"CSS, JS",
+Fresh_URL,Plugin that keeps your URLs clean.,Global Feature,,JS,
+GLightbox,A touchable pure JavaScript lightbox.,Gallery/Lightbox,,"CSS, JS",https://github.com/biati-digital/glightbox
+Listjs,"Search, sort, filters, flexibility to tables, list and more!",Filters/Sorting,,JS,https://github.com/javve/list.js
+Photoswipe,Responsive JavaScript Image Gallery.,Gallery/Lightbox,,"CSS, JS",
+Splidejs,"The lightweight, flexible and accessible slider/carousel.","Content, Design, Slider",,JS,https://github.com/Splidejs/splide
+Accordion,A small plugin for creating accordion functionality.,"Accordion, Content",,JS,https://github.com/michu2k/Accordion
+Smooth_Scroll,An old JS library for manipulating smooth scroll behavior.,Global Feature,,JS,
+Sticky_Header,WP Rig component for sticky header.,Global Feature,,JS,
+Stickyjs,A library for sticky elements written in vanilla JavaScript.,Global Feature,,JS,
+Sticky_Sidebar,A pure JavaScript plugin for making smart and high performance sticky sidebar.,Global Feature,,JS,
+Tingle,A minimalist and easy-to-use modal pure JavaScript plugin.,"Content, Design, Popup/Modal",,"CSS, JS",https://github.com/robinparisi/tingle
+Tocbot,Tocbot builds a table of contents (TOC) from headings in an HTML document.,Content,,"CSS, JS",
+Topbar,WP Rig component for a closable topbar element.,Global Feature,,"CSS, JS",
+Typedjs,JS library for typing animation of text.,"Content, Design",,JS,
+TypeIt,JS library for typing animation of text. (Paid but realy flexible).,"Content, Design",,JS,
+VanillaJSAccordion,WP Rig component for accordion functionality.,"Content, Design",,"CSS, JS",
